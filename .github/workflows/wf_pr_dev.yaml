@@ -21,4 +21,4 @@ jobs:
       - name: Git and Node Version
         run: |
           git -version
-          node --version
+          node --version     
